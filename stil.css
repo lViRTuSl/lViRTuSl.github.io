@@ -34,7 +34,7 @@ a{color:inherit}
 .dugme:hover{transform:translateY(-2px)}
 /* çerçeveler */
 .cerceve{margin:0;justify-self:center}
-.cerceve button,.galeri button{all:unset;display:block;cursor:zoom-in;box-sizing:border-box}
+.cerceve button,.galeri button,.gorsel button{all:unset;display:block;cursor:zoom-in;box-sizing:border-box}
 .cerceve button:focus-visible,.galeri button:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .tv button,.pen button{background:#0b0b0d;padding:9px;border-radius:14px;box-shadow:0 26px 50px -18px #000a}
 .tv img,.pen img{border-radius:7px}
@@ -47,7 +47,8 @@ a{color:inherit}
 .sahne .tel img{height:min(62vh,600px);width:auto}
 /* modüller */
 .modul{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);align-items:center;padding:clamp(40px,5vw,80px) clamp(20px,5vw,80px)}
-.modul:not(.renkli)+.modul:not(.renkli){padding-top:0}
+.modul.ters:not(.renkli){background:var(--acik)}
+.modul.g1t,.modul.g2t{padding-block:clamp(32px,4vw,60px)}
 .modul.renkli{background:var(--z);color:#fff}
 .modul.ters .soz{order:2}
 .modul.yalin{grid-template-columns:minmax(0,1fr)}
@@ -58,9 +59,9 @@ a{color:inherit}
 .renkli .soz li{border-color:#ffffff38}
 .gorsel{display:flex;justify-content:center;align-items:center;gap:22px}
 .gorsel figure{margin:0}
-.gorsel button{all:unset;display:block;cursor:zoom-in;box-sizing:border-box}
 .gorsel button:focus-visible{outline:3px solid currentColor;outline-offset:4px}
-.gorsel .tel img{height:auto;width:min(100%,270px)}
+.gorsel .tel{max-width:286px}
+.gorsel .tel img{height:auto;width:100%}
 .gorsel .tv button,.gorsel .pen button,.gorsel .tel button{box-shadow:0 16px 34px -18px #000a}
 .modul.g2v .gorsel,.modul.g2p .gorsel{flex-direction:column}
 .modul.g3tv{grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
