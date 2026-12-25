@@ -1,0 +1,26 @@
+🕌 Namaz vakitleri
+Konum bekleniyor
+Konum izni ver ya da aşağıda şehrini yaz.
+⚙️ Namaz ayarları
+▴
+Vakitler için konum gerekli.
+📍 Konum
+▴
+Konum yok
+Konum 6 saatte bir otomatik güncellenir.
+Konumu şimdi güncelle
+veya şehir / ilçe
+Ayarla
+Konum alınamadı. Konumu aç veya şehir gir.
+🔔 Hatırlatmalar
+▾
+✅ Alarm güvenilirliği
+▾
+🌙 Ramazan
+▾
+Bugün
+Takvim
+İlaçlar
+Namaz
+Analiz
+Ben
