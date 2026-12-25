@@ -65,4 +65,56 @@ def akl():
         izin()
     time.sleep(3);izin();shot('aklimda-1')
     for i,t in enumerate(['Takvim','İlaçlar','Namaz','Analiz','Ben','Bugün'],2):tap(t,last=True,wait=3);shot(f'aklimda-{i}')
-for f in (macro,vid,yeni):guvenli(f);sh('input keyevent 3')
+def yaz(m):sh(f'input text {m}');time.sleep(1.5)
+def anahtar(n=0):
+    a('shell','uiautomator dump /sdcard/u.xml')
+    try:b=[[int(v) for v in re.findall(r'\d+',x.get('bounds'))] for x in X.fromstring(a('exec-out','cat /sdcard/u.xml')).iter('node') if x.get('checkable')=='true'][n];sh(f'input tap {(b[0]+b[2])//2} {(b[1]+b[3])//2}');time.sleep(3)
+    except Exception as e:print('anahtar',e)
+def ilac(ad,kez):
+    tap('İlaçlar',last=True,wait=3)
+    if not tap('İlaç ekle',wait=3):return
+    tap('Kapat','Şimdi değil') if any('izin' in t.lower() for t,_ in ui()) else None
+    if not tap('ör. Parol'):
+        swipe();tap('ör. Parol')
+    yaz(ad);sh('input keyevent 111');time.sleep(1);shot('akl-ara-'+ad)
+    tap('adıyla ekle',wait=3);shot('akl-ekle-'+ad)
+    tap(str(kez));swipe();shot('akl-ekle2-'+ad)
+    tap('Kaydet','Ekle','Evet, ekle',last=True,wait=3);shot('akl-ekle3-'+ad)
+def akl2():
+    p='com.virtus.remens'
+    a('install','-r','-g','apk/AKLIMDA.apk',t=180)
+    for o in ['SCHEDULE_EXACT_ALARM','USE_FULL_SCREEN_INTENT','SYSTEM_ALERT_WINDOW']:sh(f'appops set {p} {o} allow')
+    sh(f'dumpsys deviceidle whitelist +{p}');a('emu','geo','fix','28.9784','41.0082')
+    sh('settings put secure location_mode 3')
+    sh(f'monkey -p {p} -c android.intent.category.LAUNCHER 1');time.sleep(9);izin();tap('Kadın')
+    for i in range(12):
+        x=[t for t,_ in ui()]
+        if 'Bugün' in x and 'Takvim' in x:break
+        if not (tap('İleri') if 'İleri' in x else tap('Başla') if 'Başla' in x else tap('Tamam','Kapat','Anladım')):break
+        izin()
+    time.sleep(3);izin()
+    tap('Namaz',last=True,wait=3);anahtar();izin();time.sleep(6);tap('Konum',wait=2)
+    if tap('şehir / ilçe'):
+        yaz('Istanbul');sh('input keyevent 111');time.sleep(1);tap('Ayarla',wait=8)
+    shot('akl-namaz0');tap('Bugün',last=True);tap('Namaz',last=True,wait=4);shot('akl-namaz');swipe();shot('akl-namaz2')
+    tap('Ben',last=True,wait=3);tap('Menopoz',wait=3);tap('Bugün',last=True,wait=3);shot('akl-menopoz');swipe();shot('akl-menopoz2')
+    tap('Ben',last=True,wait=3);tap('Gebelik',wait=3);shot('akl-ben')
+    if tap('Son adet tarihi'):
+        for _ in range(3):tap('önceki ay','previous month',wait=1.5)
+        tap('15',wait=1);shot('akl-tarih');tap('Tamam','OK','Seç')
+    tap('Bugün',last=True,wait=3);shot('akl-gebelik');swipe();shot('akl-gebelik2');swipe();shot('akl-gebelik3')
+    guvenli(lambda:ilac('Parol',2));guvenli(lambda:ilac('Magnezyum',1))
+    for _ in range(3):
+        if any(t=='İlaçlar' for t,_ in ui()):break
+        sh('input keyevent 4');time.sleep(2)
+    tap('İlaçlar',last=True,wait=3);shot('akl-ilaclar')
+    tap('Ben',last=True,wait=3);tap('Sağlık kayıtları',wait=3);shot('akl-saglik');swipe();shot('akl-saglik2')
+    sh(f'pm clear {p}');sh(f'pm grant {p} android.permission.POST_NOTIFICATIONS')
+    sh(f'monkey -p {p} -c android.intent.category.LAUNCHER 1');time.sleep(9);izin();tap('Erkek')
+    for i in range(12):
+        x=[t for t,_ in ui()]
+        if 'Bugün' in x and 'Takvim' in x:break
+        if not (tap('İleri') if 'İleri' in x else tap('Başla') if 'Başla' in x else tap('Tamam','Kapat','Anladım')):break
+        izin()
+    time.sleep(3);izin();shot('akl-erkek');swipe();shot('akl-erkek2');swipe();shot('akl-erkek3')
+for f in (akl2,):guvenli(f)
