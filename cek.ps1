@@ -21,7 +21,7 @@ function Cek($desen,$ad){
   $g.CopyFromScreen($r.L,$r.T,0,0,$b.Size);$b.Save("$pwd/o/$ad.png");"cekildi $ad $($w.Value)"
 }
 '{"kayit_modu":"ekran","segment_dakika":5,"genislik":null,"yukseklik":null,"crf":18,"mikrofon_ac":true,"mikrofon_cihaz_var":true,"sistem_sesi_ac":true,"sistem_cihaz_var":true,"cikti_klasoru":"C:\\Temp","kisayol_baslat":"ctrl+r","kisayol_durdur":"ctrl+t"}'|Set-Content giris.json
-Get-Process ServerManager,WindowsTerminal -ErrorAction SilentlyContinue|Stop-Process -Force
+(New-Object -ComObject Shell.Application).MinimizeAll();Start-Sleep 1
 Start-Process w/DeskCamREC.exe -ArgumentList '--ayarlar-penceresi',"$pwd/giris.json","$pwd/cikis.json";Start-Sleep 25;Cek 'DeskCamREC' 'deskcamrec-ayarlar';Get-Process DeskCamREC -EA 0|Stop-Process -Force
 Start-Process w/DeskCamREC.exe -ArgumentList '--kilavuz';Start-Sleep 15;Cek 'DeskCamREC' 'deskcamrec-kilavuz';Get-Process DeskCamREC -EA 0|Stop-Process -Force
 Start-Process w/ViDDoWN.exe;Start-Sleep 25;Cek 'ViDDoWN|FFmpeg' 'viddown-win';([W]::All()|ForEach-Object Value) -join ' | ';Get-Process ViDDoWN -EA 0|Stop-Process -Force
