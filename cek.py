@@ -36,13 +36,13 @@ def guvenli(f):
     try:f()
     except Exception as e:print('HATA',f.__name__,e,flush=True)
 def macro():
-    ac('MaCRoBLue','com.virtus.macroblue');shot('macroblue-0')
-    for i,t in enumerate(['Kumanda','Touchpad','Klavye','Makro'],1):tap(t,last=True);shot(f'macroblue-{i}')
+    ac('MaCRoBLue','com.virtus.macroblue');sh('input keyevent 4');time.sleep(2)
+    for i,x in enumerate([150,520,722,924],1):sh(f'input tap {x} 2190');time.sleep(3);shot(f'macroblue-{i}')
 def yeni():
     ac('YeniKapi','com.virtus.yenikapi');shot('yenikapi-0')
     for t in ['Tamam','Anladım','Başla','Kapat']:
         if any(t==x for x,_ in ui()):tap(t)
-    shot('yenikapi-1');sh('input tap 540 900');time.sleep(3)
+    shot('yenikapi-1');sh('input tap 540 650');time.sleep(3)
     for t in ['Tamam','OK']:
         if any(t==x for x,_ in ui()):tap(t)
     time.sleep(6);shot('yenikapi-2')
@@ -50,7 +50,10 @@ def yeni():
 def soz():
     ac('SozMuzikKlipAI','com.virtus.sozklip');shot('sozmuzik-0');swipe();shot('sozmuzik-1');swipe();shot('sozmuzik-2');sh('input swipe 540 700 540 1900 200');sh('input swipe 540 700 540 1900 200');tap('Ayarlar',wait=3);shot('sozmuzik-3')
 def vid():
-    ac('viddown','com.viddown.app');time.sleep(12);shot('viddown-0');tap('Menü');tap('Desteklenen siteler',wait=3);shot('viddown-1');sh('input keyevent 4');time.sleep(1);tap('Ayarlar',wait=3);shot('viddown-2')
+    ac('viddown','com.viddown.app');time.sleep(12);tap('Tamam',wait=3);shot('viddown-0')
+    if tap('YouTube, X'):
+        sh('input text https://archive.org/details/BigBuckBunny_124');time.sleep(1);sh('input keyevent 4');time.sleep(1)
+        tap('Ekle','Listeye Ekle','İndir',wait=15);shot('viddown-3');tap('Tümünü','İndirmeye Başla','Başlat',wait=9);shot('viddown-4')
 def akl():
     ac('AKLIMDA','com.virtus.remens');shot('aklimda-0');tap('Kadın');
     for i in range(12):
@@ -62,4 +65,4 @@ def akl():
         izin()
     time.sleep(3);izin();shot('aklimda-1')
     for i,t in enumerate(['Takvim','İlaçlar','Namaz','Analiz','Ben','Bugün'],2):tap(t,last=True,wait=3);shot(f'aklimda-{i}')
-for f in (macro,yeni,soz,akl,vid):guvenli(f);sh('input keyevent 3')
+for f in (macro,vid,yeni):guvenli(f);sh('input keyevent 3')
