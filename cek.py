@@ -93,22 +93,10 @@ def akl2():
         if not (tap('İleri') if 'İleri' in x else tap('Başla') if 'Başla' in x else tap('Tamam','Kapat','Anladım')):break
         izin()
     time.sleep(3);izin()
-    tap('Namaz',last=True,wait=3);anahtar();izin();time.sleep(6);tap('Konum',wait=2)
+    tap('Namaz',last=True,wait=3);anahtar();izin();time.sleep(6);tap('📍',wait=2);shot('akl-konum');swipe()
     if tap('şehir / ilçe'):
-        yaz('Istanbul');sh('input keyevent 111');time.sleep(1);tap('Ayarla',wait=8)
+        yaz('Istanbul');time.sleep(1);shot('akl-konum2');b=[b for t,b in ui() if t=='Ayarla'][-1];sh(f'input tap {(b[0]+b[2])//2} {(b[1]+b[3])//2}');time.sleep(12)
     shot('akl-namaz0');tap('Bugün',last=True);tap('Namaz',last=True,wait=4);shot('akl-namaz');swipe();shot('akl-namaz2')
-    tap('Ben',last=True,wait=3);tap('Menopoz',wait=3);tap('Bugün',last=True,wait=3);shot('akl-menopoz');swipe();shot('akl-menopoz2')
-    tap('Ben',last=True,wait=3);tap('Gebelik',wait=3);shot('akl-ben')
-    if tap('Son adet tarihi'):
-        for _ in range(3):tap('önceki ay','previous month',wait=1.5)
-        tap('15',wait=1);shot('akl-tarih');tap('Tamam','OK','Seç')
-    tap('Bugün',last=True,wait=3);shot('akl-gebelik');swipe();shot('akl-gebelik2');swipe();shot('akl-gebelik3')
-    guvenli(lambda:ilac('Parol',2));guvenli(lambda:ilac('Magnezyum',1))
-    for _ in range(3):
-        if any(t=='İlaçlar' for t,_ in ui()):break
-        sh('input keyevent 4');time.sleep(2)
-    tap('İlaçlar',last=True,wait=3);shot('akl-ilaclar')
-    tap('Ben',last=True,wait=3);tap('Sağlık kayıtları',wait=3);shot('akl-saglik');swipe();shot('akl-saglik2')
     sh(f'pm clear {p}');sh(f'pm grant {p} android.permission.POST_NOTIFICATIONS')
     sh(f'monkey -p {p} -c android.intent.category.LAUNCHER 1');time.sleep(9);izin();tap('Erkek')
     for i in range(12):
@@ -116,5 +104,10 @@ def akl2():
         if 'Bugün' in x and 'Takvim' in x:break
         if not (tap('İleri') if 'İleri' in x else tap('Başla') if 'Başla' in x else tap('Tamam','Kapat','Anladım')):break
         izin()
+    time.sleep(5);sh(f'monkey -p {p} -c android.intent.category.LAUNCHER 1');time.sleep(8);izin()
+    for i in range(8):
+        x=[t for t,_ in ui()]
+        if 'Bugün' in x and 'İlaçlar' in x:break
+        tap('İleri') if 'İleri' in x else tap('Başla') if 'Başla' in x else tap('Erkek','Tamam','Kapat','Anladım');izin()
     time.sleep(3);izin();shot('akl-erkek');swipe();shot('akl-erkek2');swipe();shot('akl-erkek3')
 for f in (akl2,):guvenli(f)
