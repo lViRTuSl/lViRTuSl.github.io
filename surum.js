@@ -4,13 +4,8 @@
   const mb = b => (b / 1048576).toFixed(b < 10485760 ? 1 : 0).replace('.', ',') + ' MB';
   const yaz = (li, url, surum, boyut) => {
     if (!/^https:\/\/(github\.com|raw\.githubusercontent\.com)\/lViRTuSl\//i.test(url)) return;
+    for (const a of document.querySelectorAll(`[data-hedef="${li.id}"]`)) a.href = url;
     li.querySelector('a').href = url;
-    // DeskCamREC: ilk hazır EXE yayınlanınca kaynak kod ZIP'inin yerini alır.
-    if (/\.exe$/i.test(url) && li.querySelector('a').textContent.startsWith('ZIP')) {
-      li.querySelector('a').textContent = 'EXE indir';
-      li.querySelector('h3').textContent = 'Windows';
-      li.querySelector('span').textContent = 'EXE';
-    }
     li.querySelector('.surum').textContent = 'Sürüm ' + surum.replace(/^v/, '') + (boyut ? ', ' + mb(boyut) : '');
   };
   const al = u => fetch(u).then(r => { if (!r.ok) throw r.status; return r.json(); });
