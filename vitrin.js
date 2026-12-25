@@ -8,7 +8,7 @@
   kutu.append(resim, yazi);
   document.body.append(kutu);
   kutu.addEventListener('click', () => kutu.close());
-  for (const d of document.querySelectorAll('.cerceve button, .galeri button')) d.addEventListener('click', () => {
+  for (const d of document.querySelectorAll('.cerceve button, .gorsel button, .galeri button')) d.addEventListener('click', () => {
     const i = d.querySelector('img');
     resim.src = i.src; resim.alt = yazi.textContent = i.alt;
     kutu.showModal();
