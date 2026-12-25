@@ -1,0 +1,16 @@
+Son reglin
+Başlangıç: seç
+Hatırlamıyorum
+Reglim hâlâ devam ediyor
+Ortalama döngü süresi
+Azalt
+28 gün
+Artır
+Ortalama regl süresi
+Azalt
+5 gün
+Artır
+Bilmiyorsan varsayılanları bırak; AKLIMDA kayıtlarından öğrenir.
+Geri
+Atla
+İleri

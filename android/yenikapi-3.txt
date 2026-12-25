@@ -1,0 +1,23 @@
+Güvenlik duvarı
+Uygulamaların Wi‑Fi ve mobil veri erişimini yönet
+Motor kapalı
+Kurallar YeniKapı açıkken uygulanır. Kalkan ekranından başlat.
+Uygulama ara
+Kullanıcı
+Engelliler
+Tümü
+Uygulama
+Wi‑Fi
+Mobil
+MaCRoBLue
+com.virtus.macroblue
+Wi‑Fi: izinli
+Mobil: izinli
+Engelli adresler (0)
+Ekle
+Bağlantı sekmesinde bir adrese dokunup engelleyebilir ya da buradan ekleyebilirsin. Alan adı engeli alt alan adlarını da kapsar.
+Kalkan
+Kullanım
+Bağlantı
+Duvar
+Ayarlar

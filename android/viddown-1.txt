@@ -1,0 +1,15 @@
+Desteklenen siteler ve uygulamalar
+Video ve sosyal medya
+YouTube · X (Twitter) · Instagram · TikTok · Facebook · Reddit · Vimeo · Dailymotion · Twitch · Pinterest · Tumblr · Bluesky · Threads · LinkedIn · Snapchat · VK · OK.ru · Bilibili · Rumble · Kick · Odysee · Streamable · Imgur · 9GAG
+Müzik ve ses
+SoundCloud · Bandcamp · Mixcloud · Audiomack (yalnızca ses kaynakları otomatik MP3)
+Canlı yayın kaydı
+Twitch · YouTube · Kick ve benzeri (yayın bitene kadar veya Durdur'a basana kadar kaydeder)
+Haber, TV ve diğerleri
+TED · BBC · CNN · ARTE · NBC ve yt-dlp'nin desteklediği 1000+ site
+Listede olmayan siteler
+Menü → "Tarayıcıdan yakala": siteyi uygulama içinde açıp videoyu oynat, bulunan akışı indir
+Uygulamalardan
+Paylaş menüsü → ViDDoWN, bağlantıya dokunma veya metin seçip "ViDDoWN ile indir"
+Bir daha gösterme (güncellemeden sonra yine gösterilir)
+Tamam

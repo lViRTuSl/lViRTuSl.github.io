@@ -1,0 +1,22 @@
+Kayıt klasörü
+Download/ViDDoWN (varsayılan)
+Klasör Seç
+Varsayılana Dön
+Varsayılan biçim ve kalite
+MP3
+MP4
+  Uyumlu MP4: her cihazda oynat (H.264 + AAC)
+Android TV, medya oynatıcı ve eski cihazlarda "sadece ses var" sorununu önler. Kaynak uyumsuz bir kodekse (ör. VP9/AV1) indirirken dönüştürülür; bu işlem telefonda yavaş olabilir.
+MP3 kalitesi
+128k
+192k
+320k
+MP4 kalitesi
+Best
+1080p
+720p
+480p
+Eşzamanlı indirme sayısı: 3
+Hız sınırı
+Geri
+Ayarlar

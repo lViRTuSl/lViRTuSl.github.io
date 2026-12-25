@@ -1,0 +1,20 @@
+Yapay zekâ servisleri
+Etkin olanlar yukarıdan aşağı sırayla denenir; biri çalışmazsa sıradakine geçilir. Ücretsiz olanlar varsayılan olarak açık.
+Metin (sahne yazımı)
+Google Gemini
+Ücretsiz katman · anahtar gerekli
+API anahtarı
+Boş
+Yapıştır
+Göster
+Kaydet
+gemini-flash-latest
+Model
+Anahtar sayfasını aç
+1. Google hesabınla aç.
+2. "Create API key"e bas.
+3. Anahtarı kopyalayıp yapıştır.
+Sözleri şarkıya zamanlamak için de kullanılır.
+Groq
+Ücretsiz katman · anahtar gerekli
+Tamam

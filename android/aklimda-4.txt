@@ -1,0 +1,12 @@
+🕌 Namaz vakitleri
+Namaz vakitleri kapalı
+Aşağıdaki "Namaz ayarları" anahtarını aç. Konumuna göre Diyanet vakitleri gelir, vakit girince alarm çalar.
+⚙️ Namaz ayarları
+▴
+Açınca konumuna göre Diyanet vakitleriyle namaz hatırlatması ve alarm kurulur.
+Bugün
+Takvim
+İlaçlar
+Namaz
+Analiz
+Ben
