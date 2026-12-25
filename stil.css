@@ -64,7 +64,7 @@ a{color:inherit}
 .gorsel .tel img{height:auto;width:100%}
 .gorsel .tv button,.gorsel .pen button,.gorsel .tel button{box-shadow:0 16px 34px -18px #000a}
 .modul.g2v .gorsel,.modul.g2p .gorsel{flex-direction:column}
-.modul.g3tv{grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
+@media(min-width:1181px){.modul.g3tv{grid-template-columns:minmax(0,4fr) minmax(0,7fr)}}
 .modul.g2tv .tv,.modul.g2pt .pen{flex:3}.modul.g2tv .tel,.modul.g2pt .tel{flex:1.1}.modul.g3tv .tv{flex:2.6}.modul.g3tv .tel{flex:1}
 .modul.g2tv .gorsel,.modul.g2pt .gorsel,.modul.g3tv .gorsel{flex-direction:row;flex-wrap:nowrap}
 .kenar{padding:0 clamp(20px,5vw,80px)}
