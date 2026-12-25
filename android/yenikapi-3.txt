@@ -1,0 +1,26 @@
+Güvenlik duvarı
+Uygulamaların Wi‑Fi ve mobil veri erişimini yönet
+Şu anki ağ: Wi‑Fi   •   tüm uygulamalar korunuyor
+Uygulama ara
+Kullanıcı
+Engelliler
+Tümü
+Uygulama
+Wi‑Fi
+Mobil
+MaCRoBLue
+com.virtus.macroblue
+Wi‑Fi: izinli
+Mobil: izinli
+ViDDoWN - Video Downloader
+com.viddown.app
+Wi‑Fi: izinli
+Mobil: izinli
+Engelli adresler (0)
+Ekle
+Bağlantı sekmesinde bir adrese dokunup engelleyebilir ya da buradan ekleyebilirsin. Alan adı engeli alt alan adlarını da kapsar.
+Kalkan
+Kullanım
+Bağlantı
+Duvar
+Ayarlar

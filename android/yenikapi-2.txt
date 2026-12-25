@@ -1,0 +1,19 @@
+YeniKapı
+DPI aşımı • root gerektirmez
+Kullanma kılavuzu
+Korumalı
+Aç/Kapat
+Açık • 00:00:11
+Hız testi
+Speedtest
+Fast.com
+Testi başlat
+Test süresince Kalkan açıksa diğer uygulamaların interneti geçici olarak bekletilir.
+Kesintisiz çalışma
+Sistem YeniKapı'yı arka planda kapatmasın diye pil optimizasyonundan muaf tut.
+Muaf tut
+Kalkan
+Kullanım
+Bağlantı
+Duvar
+Ayarlar

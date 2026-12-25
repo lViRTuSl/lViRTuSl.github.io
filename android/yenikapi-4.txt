@@ -1,0 +1,14 @@
+Uygulamalar
+Anlık
+Saatlik
+Günlük
+Haftalık
+Aylık
+Kullanım erişimi gerekli
+Saatlik/günlük/haftalık/aylık uygulama kullanımını görmek için Android'in "Kullanım erişimi" iznini ver.
+İzin ver
+Kalkan
+Kullanım
+Bağlantı
+Duvar
+Ayarlar

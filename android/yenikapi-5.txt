@@ -1,0 +1,22 @@
+Ayarlar
+Kullanma kılavuzu
+Kurulum, sorun giderme ve sık sorulanlar
+DPI aşımı
+Strateji
+Otomatik • --split 1+s --disorder 3+s --tlsrec 3+s --mod-http h,d
+Otomatik strateji taraması
+Adayları sırayla dener, discord.com açılanı kaydeder
+Alan adı listesi
+Tüm alan adlarına uygula
+Tünel
+Bölünmüş tünel
+Tüm uygulamalar
+DNS
+Şifreli DNS (DoH, otomatik)
+QUIC'i engelle
+UDP 443 kesilir, uygulamalar DPI aşımının çalıştığı TCP'ye geçer
+Kalkan
+Kullanım
+Bağlantı
+Duvar
+Ayarlar
