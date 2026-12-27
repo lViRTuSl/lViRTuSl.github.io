@@ -14,3 +14,8 @@
     kutu.showModal();
   });
 }
+// Ana sayfa: cihaza göre süz
+for (const b of document.querySelectorAll('[data-suz]')) b.addEventListener('click', () => {
+  for (const d of document.querySelectorAll('[data-suz]')) d.setAttribute('aria-pressed', d === b);
+  for (const u of document.querySelectorAll('[data-cihaz]')) u.hidden = b.dataset.suz && !u.dataset.cihaz.split(' ').includes(b.dataset.suz);
+});
