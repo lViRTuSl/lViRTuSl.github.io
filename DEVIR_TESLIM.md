@@ -1,0 +1,93 @@
+# lvirtusl.github.io (ürün tanıtım sitesi): devir teslim belgesi
+
+Son güncelleme: 2026-12-30 · Yapay zekâ talimatları: `AGENTS.md` · Her iş, §9 **İş günlüğü** bölümüne aynı iş içinde yazılır.
+
+> Bu belgeler `belgeler` dalındadır, `main`'de değildir. Nedeni: `main`'deki her dosya sitede herkese açılır, her gönderim siteyi yeniden yayınlar ve yayın betiği deponun içini silip baştan yazar.
+
+## 1. Amaç ve kapsam
+
+ViRTuS uygulamalarını tanıtan ve indirten Türkçe, ücretsiz, durağan site: <https://lvirtusl.github.io/>. Ana sayfa bir ürün vitrinidir; her ürünün bir tanıtım, bir kılavuz sayfası vardır.
+
+Sitedeki sekiz ürün: TV Oyunları, GüneBakan, AKLIMDA, MaCRoBLue, YeniKapı, SözMüZiK KliP AI, ViDDoWN, DeskCamREC. **Sahibinin sitede istemediği projeler vardır; listede olmayan bir projeyi ekleme, önce sor.**
+
+## 2. Şu anki durum
+
+- Yayında: `main` / kök dizin (GitHub Pages). Son içerik güncellemesi 2026-12-27 (`81c0aee`).
+- O güncellemede bakılan sürümler: TV Oyunları 1.22.0, MaCRoBLue 1.3.6, ViDDoWN 1.5.1, SözMüZiK 0.8.1, YeniKapı 0.6.0, DeskCamREC 1.0.0, GüneBakan 0.8.35, AKLIMDA 4.3.0.
+- **Sitede henüz anlatılmayanlar:** TV Oyunları 2.0.0 (yeni giriş düzeni, davet, avatar) ve GüneBakan 0.8.36-0.9.2 (Akıllı ev, Google Home). İndirme düğmeleri yine de en son sürümü gösterir.
+
+## 3. Depo haritası
+
+| Yol | İçerik |
+| --- | --- |
+| `index.html` | Ana sayfa: cihaz süzgeci, ürün kartları, kurulum adımları, sık sorulanlar |
+| `<ürün>.html`, `<ürün>-kilavuz.html` | Tanıtım ve kılavuz sayfaları (üretilmiş HTML) |
+| `stil.css`, `vitrin.js` | Görünüm; görüntü büyütme ve süzgeç |
+| `surum.js` | İndirme düğmelerini sayfa açılınca son sürüme çevirir (GitHub Releases, GüneBakan'da `latest.json`, AKLIMDA'da `update.json`); ulaşamazsa HTML'deki hazır bağlantı kalır |
+| `img/`, `icon/`, `kart/` | Ekran görüntüleri (webp), simgeler, paylaşım kartları |
+| `.nojekyll` | Jekyll'i kapatır, silme |
+
+Dallar: `main` (yayın), `belgeler` (bu belge), `ekran` (ekran görüntüsü çeken GitHub iş akışı), `ekran-cikti*` (o akışın çıktıları).
+
+## 4. Sayfalar nasıl üretilir
+
+HTML elle yazılmaz; sayfalar Python betikleriyle üretilir: `icerik.py` (metinler, kılavuzlar), `uret2.py` (sayfa üretici), `resim.py` (görüntü listesi), `kart.py` (paylaşım kartları), `yayin.sh` (üret, bağlantıları denetle, gönder).
+
+**Bu betikler depoda yoktur**; sahibinin proje çalışma alanında durur. Devralan kişi önce onları sahibinden istemelidir. Betikler olmadan HTML doğrudan düzenlenebilir, ama sonraki üretim bu düzeltmeleri siler; bu durumda hangi yolun esas olduğunu sahibine sor.
+
+`yayin.sh` deponun içini silip üretilen dosyalarla doldurur. Önce `main`'de başka birinin elle yaptığı commit var mı bak ve onu kaynağa işle.
+
+## 5. Güncelleme ve yayın
+
+1. Yalnız sahibi **"siteyi güncelle"** deyince yapılır; zamanlanmış güncelleme ya da uyarı yoktur.
+2. Sekiz uygulamanın son güncellemeden beri çıkan sürümlerine, sürüm notlarına ve kılavuzlarına bakılır (§2'deki liste başlangıçtır).
+3. Tanıtım, görüntü, kılavuz ve hazır sürüm bilgileri birlikte güncellenir; ayrı taslak hazırlanmadan `main`'e gönderilir. Az deneme yeter: kırık bağlantı denetimi, masaüstü ve telefon genişliğinde bakış.
+4. Bu belgede §2 tarih ve sürümleri, §9 günlüğü yenilenir.
+
+`main`'e gönderim Pages yayınını kendiliğinden başlatır; commit mesajındaki `[skip ci]`'nin bunu durdurduğu doğrulanmadı.
+
+## 6. Sahibinin kararları
+
+- ViDDoWN, SözMüZiK ve TV Oyunları sayfalarında depo bağlantısı yoktur, yalnız indirme vardır.
+- Çok Bilmiş'in soru kaynağı notu sitede küçük yazıyla durur; kaldırma.
+- İndirme bağlantıları her zaman son sürümü göstersin.
+- Site ilgi çekici, kolay ve bilgilendirici olsun; metinler uygulama kılavuzlarından beslensin, yavan kalmasın.
+- Özel alan adı şimdilik yok.
+- Üzerinde kişi adı görünen ekran görüntüleri siteye konmaz. Uygulama görüntüsündeki değerler örnek/simülatör verisi olmalı.
+
+## 7. Bilinen eksikler
+
+- TVuno, MultiPoly ve Çok Bilmiş'in telefonda tek başına oynanırkenki görüntüleri yok.
+- İndirme ve kurulum adımları gerçek cihazda sayfadan izlenerek denenmedi.
+- GitHub API sınırına takılan ziyaretçi son sürüm yerine hazır bağlantıyı görür.
+
+## 8. Açık işler
+
+1. TV Oyunları 2.0.0 ve GüneBakan 0.9.x tanıtımı (sahibi "siteyi güncelle" deyince).
+2. Üretim betiklerinin depoya alınıp alınmayacağı (sahibinin kararı).
+
+## 9. İş günlüğü
+
+- **2026-12-30** · Devir belgesi ve yapay zekâ talimatları `belgeler` dalına eklendi. Yayındaki site değişmedi.
+- **2026-12-27** · Ana sayfa ve ürün sayfaları yenilendi: cihaz süzgeci, kurulum adımları, SSS, scrubTV, online oyun.
+- **2026-12-26** · Okey, TabuTV, tek başına oyun; MaCRoBLue yenilikleri; sürümler.
+- **2026-12-25** · Site kuruldu, ürün vitrinine çevrildi, kılavuzlar ve görüntüler eklendi.
+
+## 10. Commit geçmişi (2026-12-30'a kadar `main`'in tamamı)
+
+- 2026-12-27 `81c0aee` Telefon çerçevelerini düzelt
+- 2026-12-27 `076100c` Kart düzeni ve online notu
+- 2026-12-27 `6cc734d` Ana sayfayı ve ürün sayfalarını yenile; scrubTV ve online oyun
+- 2026-12-27 `9698880` TV Oyunları: Online oyna bağlantısı
+- 2026-12-26 `85d2970` Ters bölümlerde görüntüleri büyüt
+- 2026-12-26 `0a1fe82` TV Oyunları: Okey, TabuTV ve tek başına oyun; MaCRoBLue eşleşme yenilikleri; sürümler
+- 2026-12-25 `e7564cd` Namaz ve erkek kurulumu görüntüleri
+- 2026-12-25 `544d174` AKLIMDA bölümlerine görüntü ekle
+- 2026-12-25 `edc7ec6` Modül düzenini düzelt
+- 2026-12-25 `949c4e6` Stil dosyasını sürümle bağla
+- 2026-12-25 `0507ec6` Ürün tanıtımlarını genişlet, kullanma kılavuzlarını ekle
+- 2026-12-25 `32f4448` Siteyi ürün vitrinine çevir
+- 2026-12-25 `61f0e96` DeskCamREC: kaynak kod yerine hazır EXE
+- 2026-12-25 `9b09e08` DeskCamREC bağlantısı da son sürümü izlesin
+- 2026-12-25 `8bbfcf8` Ana sayfa ve sekiz proje sayfası
+- 2026-12-25 `f8a926a` Bekleme sayfası
