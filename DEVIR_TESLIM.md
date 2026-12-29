@@ -2,7 +2,7 @@
 
 Son güncelleme: 2026-12-30 · Yapay zekâ talimatları: `AGENTS.md` · Her iş, §9 **İş günlüğü** bölümüne aynı iş içinde yazılır.
 
-> Bu belgeler `belgeler` dalındadır, `main`'de değildir. Nedeni: `main`'deki her dosya sitede herkese açılır, her gönderim siteyi yeniden yayınlar ve yayın betiği deponun içini silip baştan yazar.
+> `main`'deki her dosya, bu belge dahil, sitede herkese açıktır ve her gönderim siteyi yeniden yayınlar. Yayın betiği deponun içini silip üretilen dosyalarla doldurur; bu üç belgenin kopyası bu yüzden yayın kaynağında (`v2/`) da durur. **Belgeyi değiştirince iki kopyayı da güncelle**, yoksa sonraki yayın eskisini geri getirir.
 
 ## 1. Amaç ve kapsam
 
@@ -27,7 +27,7 @@ Sitedeki sekiz ürün: TV Oyunları, GüneBakan, AKLIMDA, MaCRoBLue, YeniKapı, 
 | `img/`, `icon/`, `kart/` | Ekran görüntüleri (webp), simgeler, paylaşım kartları |
 | `.nojekyll` | Jekyll'i kapatır, silme |
 
-Dallar: `main` (yayın), `belgeler` (bu belge), `ekran` (ekran görüntüsü çeken GitHub iş akışı), `ekran-cikti*` (o akışın çıktıları).
+Dallar: `main` (yayın ve belgeler), `belgeler` (belgelerin ilk konduğu dal, artık kullanılmıyor), `ekran` (ekran görüntüsü çeken GitHub iş akışı), `ekran-cikti*` (o akışın çıktıları).
 
 ## 4. Sayfalar nasıl üretilir
 
@@ -68,7 +68,7 @@ HTML elle yazılmaz; sayfalar Python betikleriyle üretilir: `icerik.py` (metinl
 
 ## 9. İş günlüğü
 
-- **2026-12-30** · Devir belgesi ve yapay zekâ talimatları `belgeler` dalına eklendi. Yayındaki site değişmedi.
+- **2026-12-30** · Devir belgesi ve yapay zekâ talimatları eklendi; önce `belgeler` dalına, sonra sahibinin isteğiyle `main`'e. Sayfalar değişmedi.
 - **2026-12-27** · Ana sayfa ve ürün sayfaları yenilendi: cihaz süzgeci, kurulum adımları, SSS, scrubTV, online oyun.
 - **2026-12-26** · Okey, TabuTV, tek başına oyun; MaCRoBLue yenilikleri; sürümler.
 - **2026-12-25** · Site kuruldu, ürün vitrinine çevrildi, kılavuzlar ve görüntüler eklendi.
