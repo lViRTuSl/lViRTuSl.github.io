@@ -12,9 +12,9 @@ Sitedeki sekiz ürün: TV Oyunları, GüneBakan, AKLIMDA, MaCRoBLue, YeniKapı, 
 
 ## 2. Şu anki durum
 
-- Yayında: `main` / kök dizin (GitHub Pages). Son içerik güncellemesi 2026-12-27 (`81c0aee`).
-- O güncellemede bakılan sürümler: TV Oyunları 1.22.0, MaCRoBLue 1.3.6, ViDDoWN 1.5.1, SözMüZiK 0.8.1, YeniKapı 0.6.0, DeskCamREC 1.0.0, GüneBakan 0.8.35, AKLIMDA 4.3.0.
-- **Sitede henüz anlatılmayanlar:** TV Oyunları 2.0.0 (yeni giriş düzeni, davet, avatar) ve GüneBakan 0.8.36-0.9.2 (Akıllı ev, Google Home). İndirme düğmeleri yine de en son sürümü gösterir.
+- Yayında: `main` / kök dizin (GitHub Pages). Son içerik güncellemesi 2026-12-30.
+- O güncellemede bakılan sürümler: TV Oyunları 2.0.0, MaCRoBLue 1.3.6, ViDDoWN 1.5.1, SözMüZiK 0.10.0, YeniKapı 0.6.0, DeskCamREC 1.0.0, GüneBakan 0.9.2, AKLIMDA 4.4.0.
+- **Kendiliğinden yenilenen:** yalnız indirme düğmeleri ve yanlarındaki sürüm numarası (`surum.js`). Tanıtım, görüntü, kılavuz ve yeni ürün sayfası kendiliğinden eklenmez; §5'teki güncelleme gerekir.
 
 ## 3. Depo haritası
 
@@ -57,17 +57,19 @@ HTML elle yazılmaz; sayfalar Python betikleriyle üretilir: `icerik.py` (metinl
 
 ## 7. Bilinen eksikler
 
-- TVuno, MultiPoly ve Çok Bilmiş'in telefonda tek başına oynanırkenki görüntüleri yok.
+- TVuno, MultiPoly ve Çok Bilmiş'in telefonda tek başına oynanırkenki görüntüleri yok (TVuno ve MultiPoly'nin telefon görüntüleri çok oyunculu denemeden).
+- GüneBakan'ın Akıllı ev ekranının ve AKLIMDA 4.4.0'daki doz bildirimi ayarının görüntüsü yok.
+- SözMüZiK sahne görüntüleri sanal cihaz denemesinden; içindeki resimler örnektir, yapay zekâ çıktısı değildir.
 - İndirme ve kurulum adımları gerçek cihazda sayfadan izlenerek denenmedi.
 - GitHub API sınırına takılan ziyaretçi son sürüm yerine hazır bağlantıyı görür.
 
 ## 8. Açık işler
 
-1. TV Oyunları 2.0.0 ve GüneBakan 0.9.x tanıtımı (sahibi "siteyi güncelle" deyince).
-2. Üretim betiklerinin depoya alınıp alınmayacağı (sahibinin kararı).
+1. Üretim betiklerinin depoya alınıp alınmayacağı (sahibinin kararı).
 
 ## 9. İş günlüğü
 
+- **2026-12-30** · Sahibi sitedeki eksiklerin son sürümlere göre tamamlanmasını istedi. TV Oyunları 2.0.0: tek kod, davet, onay, avatar; "Online oyna" yerine "Oyuna katıl", tek başına ve uzaktan oyun kılavuzu, yeni görüntüler. SözMüZiK 0.9.0-0.10.0: dört adımlı akış, şarkıyı dinleme, görsel denetimi, kendini güncelleme; "anahtar gerekmez" bilgisi yanlıştı (anahtarsız görsel servisi artık istek kabul etmiyor), ücretsiz anahtar anlatımıyla değiştirildi. GüneBakan 0.8.36-0.9.2: Akıllı ev, Google Home, dolum süresi. AKLIMDA 4.4.0: doz bildirimi. Hazır sürüm ve boyutlar yenilendi. Öteki dört üründe yeni sürüm yoktu, dokunulmadı. AKLIMDA'nın yeni yayın yolu `release/update.json` ve `release/AKLIMDA.apk` adreslerini değiştirmedi. Denenmedi: indirip kurma, kılavuz adımlarını gerçek cihazda izleme.
 - **2026-12-30** · Devir belgesi ve yapay zekâ talimatları eklendi; önce `belgeler` dalına, sonra sahibinin isteğiyle `main`'e. Sayfalar değişmedi.
 - **2026-12-27** · Ana sayfa ve ürün sayfaları yenilendi: cihaz süzgeci, kurulum adımları, SSS, scrubTV, online oyun.
 - **2026-12-26** · Okey, TabuTV, tek başına oyun; MaCRoBLue yenilikleri; sürümler.
