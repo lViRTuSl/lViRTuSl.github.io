@@ -1,0 +1,4 @@
+calisiyor: True
+msedge: GitHub Sync
+WindowsTerminal: C:\ProgramData\GitHub\HostedComputeAgent\hosted-compute-agent
+klasor dogru: True  gitYok: False hazir: False
