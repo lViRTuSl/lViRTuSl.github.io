@@ -8,13 +8,13 @@ Son güncelleme: 2026-12-30 · Yapay zekâ talimatları: `AGENTS.md` · Her iş,
 
 ViRTuS uygulamalarını tanıtan ve indirten Türkçe, ücretsiz, durağan site: <https://lvirtusl.github.io/>. Ana sayfa bir ürün vitrinidir; her ürünün bir tanıtım, bir kılavuz sayfası vardır.
 
-Sitedeki sekiz ürün: TV Oyunları, GüneBakan, AKLIMDA, MaCRoBLue, YeniKapı, SözMüZiK KliP AI, ViDDoWN, DeskCamREC. **Sahibinin sitede istemediği projeler vardır; listede olmayan bir projeyi ekleme, önce sor.**
+Sitedeki dokuz ürün: TV Oyunları, GüneBakan, AKLIMDA, MaCRoBLue, YeniKapı, SözMüZiK KliP AI, ViDDoWN, DeskCamREC, GitHub Sync. **Sahibinin sitede istemediği projeler vardır; listede olmayan bir projeyi ekleme, önce sor.**
 
 ## 2. Şu anki durum
 
 - Yayında: `main` / kök dizin (GitHub Pages). Son içerik güncellemesi 2026-12-30.
-- O güncellemede bakılan sürümler: TV Oyunları 2.0.0, MaCRoBLue 1.3.6, ViDDoWN 1.5.1, SözMüZiK 0.10.0, YeniKapı 0.6.0, DeskCamREC 1.0.0, GüneBakan 0.9.2, AKLIMDA 4.4.0.
-- **Kendiliğinden yenilenen:** yalnız indirme düğmeleri ve yanlarındaki sürüm numarası (`surum.js`). Tanıtım, görüntü, kılavuz ve yeni ürün sayfası kendiliğinden eklenmez; §5'teki güncelleme gerekir.
+- O güncellemede bakılan sürümler: TV Oyunları 2.0.0, MaCRoBLue 1.3.6, ViDDoWN 1.5.1, SözMüZiK 0.10.0, YeniKapı 0.6.0, DeskCamREC 1.0.0, GüneBakan 0.9.2, AKLIMDA 4.4.0, GitHub Sync 2.0.1.
+- **Kendiliğinden yenilenen:** yalnız indirme düğmeleri ve yanlarındaki sürüm numarası (`surum.js`). GitHub Sync bunun dışındadır, bkz. §4. Tanıtım, görüntü, kılavuz ve yeni ürün sayfası kendiliğinden eklenmez; §5'teki güncelleme gerekir.
 
 ## 3. Depo haritası
 
@@ -25,6 +25,7 @@ Sitedeki sekiz ürün: TV Oyunları, GüneBakan, AKLIMDA, MaCRoBLue, YeniKapı, 
 | `stil.css`, `vitrin.js` | Görünüm; görüntü büyütme ve süzgeç |
 | `surum.js` | İndirme düğmelerini sayfa açılınca son sürüme çevirir (GitHub Releases, GüneBakan'da `latest.json`, AKLIMDA'da `update.json`); ulaşamazsa HTML'deki hazır bağlantı kalır |
 | `img/`, `icon/`, `kart/` | Ekran görüntüleri (webp), simgeler, paylaşım kartları |
+| `indir/GitHubSync.exe` | GitHub Sync'in indirilen dosyası; öteki ürünlerin dosyaları burada değildir |
 | `.nojekyll` | Jekyll'i kapatır, silme |
 
 Dallar: `main` (yayın ve belgeler), `belgeler` (belgelerin ilk konduğu dal, artık kullanılmıyor), `ekran` (ekran görüntüsü çeken GitHub iş akışı), `ekran-cikti*` (o akışın çıktıları).
@@ -33,14 +34,16 @@ Dallar: `main` (yayın ve belgeler), `belgeler` (belgelerin ilk konduğu dal, ar
 
 HTML elle yazılmaz; sayfalar Python betikleriyle üretilir: `icerik.py` (metinler, kılavuzlar), `uret2.py` (sayfa üretici), `resim.py` (görüntü listesi), `kart.py` (paylaşım kartları), `yayin.sh` (üret, bağlantıları denetle, gönder).
 
-**Bu betikler depoda yoktur**; sahibinin proje çalışma alanında durur. Devralan kişi önce onları sahibinden istemelidir. Betikler olmadan HTML doğrudan düzenlenebilir, ama sonraki üretim bu düzeltmeleri siler; bu durumda hangi yolun esas olduğunu sahibine sor.
+**Bu betikler depoda yoktur**; sahibinin proje çalışma alanında durur. Devralan kişi önce onları sahibinden istemelidir. **GitHub Sync'in yeni sürümü** kendiliğinden görünmez, çünkü kaynak deposu gizlidir. Yeni EXE `v2/indir/GitHubSync.exe` üstüne konur, `uret2.py` içindeki sürüm ve boyut yazısı değiştirilir, site yayınlanır. Önce EXE'nin içinde kişi adı, kullanıcı yolu ve hesap aranır.
+
+Betikler olmadan HTML doğrudan düzenlenebilir, ama sonraki üretim bu düzeltmeleri siler; bu durumda hangi yolun esas olduğunu sahibine sor.
 
 `yayin.sh` deponun içini silip üretilen dosyalarla doldurur. Önce `main`'de başka birinin elle yaptığı commit var mı bak ve onu kaynağa işle.
 
 ## 5. Güncelleme ve yayın
 
 1. Yalnız sahibi **"siteyi güncelle"** deyince yapılır; zamanlanmış güncelleme ya da uyarı yoktur.
-2. Sekiz uygulamanın son güncellemeden beri çıkan sürümlerine, sürüm notlarına ve kılavuzlarına bakılır (§2'deki liste başlangıçtır).
+2. Dokuz uygulamanın son güncellemeden beri çıkan sürümlerine, sürüm notlarına ve kılavuzlarına bakılır (§2'deki liste başlangıçtır).
 3. Tanıtım, görüntü, kılavuz ve hazır sürüm bilgileri birlikte güncellenir; ayrı taslak hazırlanmadan `main`'e gönderilir. Az deneme yeter: kırık bağlantı denetimi, masaüstü ve telefon genişliğinde bakış.
 4. Bu belgede §2 tarih ve sürümleri, §9 günlüğü yenilenir.
 
@@ -48,7 +51,7 @@ HTML elle yazılmaz; sayfalar Python betikleriyle üretilir: `icerik.py` (metinl
 
 ## 6. Sahibinin kararları
 
-- ViDDoWN, SözMüZiK ve TV Oyunları sayfalarında depo bağlantısı yoktur, yalnız indirme vardır.
+- ViDDoWN, SözMüZiK, TV Oyunları ve GitHub Sync sayfalarında depo bağlantısı yoktur, yalnız indirme vardır. GitHub Sync'in kaynağı gizli kalır, EXE'si herkese açıktır (2026-12-30).
 - Çok Bilmiş'in soru kaynağı notu sitede küçük yazıyla durur; kaldırma.
 - İndirme bağlantıları her zaman son sürümü göstersin.
 - Site ilgi çekici, kolay ve bilgilendirici olsun; metinler uygulama kılavuzlarından beslensin, yavan kalmasın.
@@ -69,6 +72,7 @@ HTML elle yazılmaz; sayfalar Python betikleriyle üretilir: `icerik.py` (metinl
 
 ## 9. İş günlüğü
 
+- **2026-12-30** · Sahibinin isteğiyle GitHub Sync eklendi: tanıtım, kılavuz, ana sayfa kartı, paylaşım kartı, `indir/GitHubSync.exe` (2.0.1). Görüntüler `ekran` dalındaki iş akışıyla sanal Windows'ta çekildi, listedeki projeler örnektir. Kılavuza imzasız program uyarısı ve "GitHub esastır" davranışı yazıldı. Denenmedi: siteden indirip gerçek bilgisayarda kurma.
 - **2026-12-30** · Sahibi sitedeki eksiklerin son sürümlere göre tamamlanmasını istedi. TV Oyunları 2.0.0: tek kod, davet, onay, avatar; "Online oyna" yerine "Oyuna katıl", tek başına ve uzaktan oyun kılavuzu, yeni görüntüler. SözMüZiK 0.9.0-0.10.0: dört adımlı akış, şarkıyı dinleme, görsel denetimi, kendini güncelleme; "anahtar gerekmez" bilgisi yanlıştı (anahtarsız görsel servisi artık istek kabul etmiyor), ücretsiz anahtar anlatımıyla değiştirildi. GüneBakan 0.8.36-0.9.2: Akıllı ev, Google Home, dolum süresi. AKLIMDA 4.4.0: doz bildirimi. Hazır sürüm ve boyutlar yenilendi. Görüntü adresleri de stil dosyası gibi içerik özetiyle (`?v=`) bağlandı; tarayıcı eski görüntüyü tutuyordu. Öteki dört üründe yeni sürüm yoktu, dokunulmadı. AKLIMDA'nın yeni yayın yolu `release/update.json` ve `release/AKLIMDA.apk` adreslerini değiştirmedi. Denenmedi: indirip kurma, kılavuz adımlarını gerçek cihazda izleme.
 - **2026-12-30** · Devir belgesi ve yapay zekâ talimatları eklendi; önce `belgeler` dalına, sonra sahibinin isteğiyle `main`'e. Sayfalar değişmedi.
 - **2026-12-27** · Ana sayfa ve ürün sayfaları yenilendi: cihaz süzgeci, kurulum adımları, SSS, scrubTV, online oyun.

@@ -7,7 +7,7 @@ Bu depoda çalışan her yapay zekâ (Claude ya da başkası) ve geliştirici i�
 - **`main` canlı sitedir:** oradaki her dosya herkese açılır, her gönderim yayındır. Yalnız sahibi "siteyi güncelle" deyince gönder.
 - `DEVIR_TESLIM.md`, `AGENTS.md` ve `CLAUDE.md` de sitede herkese açıktır. Değiştirince yayın kaynağındaki (`v2/`) kopyalarını da güncelle; yayın betiği depoyu oradan doldurur.
 - Ürün listesi sahibinindir: listede olmayan projeyi ekleme, adını yazma, önce sor.
-- ViDDoWN, SözMüZiK ve TV Oyunları sayfalarına depo bağlantısı koyma.
+- ViDDoWN, SözMüZiK, TV Oyunları ve GitHub Sync sayfalarına depo bağlantısı koyma.
 - Kişi adı, e-posta ya da kişisel veri görünen metin ve görüntü koyma; göndermeden önce HTML'de ara.
 - HTML üretilmiş dosyadır: değişikliği üretim kaynağında yap, kaynak yoksa sahibine sor.
 - Site ücretsiz ve durağan kalır: sunucu, izleme ya da reklam betiği ekleme.
