@@ -21,6 +21,9 @@
     if (tur === 'gunebakan') al(`https://raw.githubusercontent.com/${kaynak}/main/latest.json`).then(s => {
       for (const li of satirlar) { const d = s[li.dataset.dosya]; if (d) yaz(li, d.url, s.version, d.size); }
     }).catch(() => {});
+    if (tur === 'vidiguard') al(`https://raw.githubusercontent.com/${kaynak}/main/surum.json`).then(s => {
+      for (const li of satirlar) yaz(li, `https://github.com/${kaynak}/raw/main/${s.dosya}`, s.ad, s.boyut);
+    }).catch(() => {});
     if (tur === 'aklimda') al(`https://raw.githubusercontent.com/${kaynak}/main/release/update.json`).then(s => {
       for (const li of satirlar) li.querySelector('.surum').textContent = 'Sürüm ' + s.versionName;
     }).catch(() => {});
