@@ -143,7 +143,7 @@ figcaption{font-size:14.5px;color:var(--dim);margin-top:12px}
 .one .dugmeler{margin-top:22px}
 .yeni b{color:#ffd54a}
 .ob img{border-radius:12px;box-shadow:0 24px 44px -20px #000b;width:100%}
-.urun{flex:1 1 236px;background:var(--c);color:var(--t);border-radius:20px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s}
+.urun{flex:1 1 max(236px,calc(33.333% - 11px));background:var(--c);color:var(--t);border-radius:20px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s}
 .urun:hover{transform:translateY(-4px)}
 .ug{height:218px;overflow:hidden;display:flex;justify-content:center;gap:14px;padding:22px 20px 0}
 .ug img{height:auto;object-fit:cover;object-position:top;box-shadow:0 14px 30px -14px #000a}

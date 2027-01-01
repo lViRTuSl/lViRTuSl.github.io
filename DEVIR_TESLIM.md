@@ -63,7 +63,7 @@ Betikler olmadan HTML doğrudan düzenlenebilir, ama sonraki üretim bu düzeltm
 
 - TVuno, MultiPoly ve Çok Bilmiş'in telefonda tek başına oynanırkenki görüntüleri yok (TVuno ve MultiPoly'nin telefon görüntüleri çok oyunculu denemeden).
 - GüneBakan'ın Akıllı ev ekranının görüntüsü yok; panel görüntüsü 0.9.3'ten önce çekildi (şarj anı, görünüşü 0.9.3'te aynı).
-- VidiGuard'ın canlı izleme, kayıt ve yönetim ekranlarının görüntüsü yok: ikisi de eşleşmiş iki telefon ister. Listedeki kameralar örnek verilerle çizilmiştir.
+- VidiGuard'ın izleyen telefondaki canlı izleme, kayıt ve yönetim ekranlarının görüntüsü yok: eşleşmiş iki telefon ister. Listedeki kameralar örnek verilerle çizildi, çekim ekranı sanal telefonun sanal odasıdır.
 - VidiGuard'ın gerçek telefonda doğrulanmamış özellikleri sitede böyle anlatılır; doğrulandıkça metin (`icerik.py`, `uret2.py` içindeki `onot`) yenilenmeli.
 - SözMüZiK sahne görüntüleri sanal cihaz denemesinden; içindeki resimler örnektir, yapay zekâ çıktısı değildir.
 - İndirme ve kurulum adımları gerçek cihazda sayfadan izlenerek denenmedi.
