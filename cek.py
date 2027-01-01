@@ -45,10 +45,12 @@ def macro():
 def akl():
     p='com.virtus.remens'
     for o in ['SCHEDULE_EXACT_ALARM','USE_FULL_SCREEN_INTENT','SYSTEM_ALERT_WINDOW']:sh(f'appops set {p} {o} allow')
-    sh(f'dumpsys deviceidle whitelist +{p}');ac('AKLIMDA',p);shot('akl-0');tap('Erkek')
-    for i in range(12):
+    sh(f'dumpsys deviceidle whitelist +{p}');ac('AKLIMDA',p);tap('Erkek');tap('İleri',wait=6);sh(f'monkey -p {p} -c android.intent.category.LAUNCHER 1');time.sleep(8);izin()
+    if any('kim' in t and 'kullanacak' in t for t,_ in ui()):tap('Erkek')
+    for i in range(16):
         x=[t for t,_ in ui()]
         if 'Bugün' in x and 'Ayarlar' in x:break
+        if not x or 'Chrome' in x:sh(f'monkey -p {p} -c android.intent.category.LAUNCHER 1');time.sleep(8);continue
         if not (tap('İleri') if 'İleri' in x else tap('Başla') if 'Başla' in x else tap('Tamam','Kapat','Anladım')):break
         izin()
     time.sleep(3);izin();shot('akl-bugun');tap('Ayarlar',last=True,wait=3);shot('akl-ayar')
@@ -67,11 +69,5 @@ def vidi():
     for t in ['Başla','Atla','Kapat','Tamam','Anladım','Devam']:
         if any(t==x for x,_ in ui()):tap(t,wait=3);break
     shot('vg-1');tap('Ayarlar',wait=3);shot('vg-ayar');kay();shot('vg-ayar2');sh('input keyevent 4');time.sleep(2)
-    tap('Kamera olsun',wait=4);izin();shot('vg-once');kay();tap('Çekime başla',wait=14);izin();time.sleep(4);shot('vg-cek');kay();shot('vg-cek2');tap('Telefon ekle',wait=4);shot('vg-esle');sus(p)
-    sh(f'am force-stop {p}');sh(f'pm clear {p}')
-    for g in ['CAMERA','RECORD_AUDIO','POST_NOTIFICATIONS']:sh(f'pm grant {p} android.permission.{g}')
-    sh(f'monkey -p {p} -c android.intent.category.LAUNCHER 1');time.sleep(9)
-    for t in ['Başla','Atla','Kapat','Tamam','Anladım','Devam']:
-        if any(t==x for x,_ in ui()):tap(t,wait=3);break
-    tap('İzleme ve yönetim',wait=4);shot('vg-izle');sus(p)
-for f in (macro,akl,vidi):guvenli(f)
+    tap('Kamera olsun',wait=4);izin();[tap(t,wait=1) for t in ['Pil düz','şarj aleti','Güneş vurmuyor']];shot('vg-once');tap('Çekime başla',wait=14);izin();time.sleep(4);shot('vg-cek');kay();shot('vg-cek2');tap('Telefon ekle',wait=4);shot('vg-esle');sus(p)
+for f in (akl,vidi):guvenli(f)
