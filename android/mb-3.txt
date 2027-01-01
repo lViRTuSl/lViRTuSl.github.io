@@ -1,0 +1,29 @@
+Buraya yazın, anında gönderilir
+Ctrl
+Shift
+Alt
+Win
+Temizle
+Esc
+Tab
+Del
+Home
+End
+PgUp
+PgDn
+Kopyala
+Yapıştır
+Geri al
+Alt+Tab
+Masaüstü
+Tüm kısayollar, F tuşları, sayı tuşları
+MaCRoBLue
+Bağlı değil · üstten cihaz seçin
+Ayarlar
+Cihaz ekle
+Eşleştir / bağlan
+Kumanda
+Touchpad
+Klavye
+Klavye
+Makro

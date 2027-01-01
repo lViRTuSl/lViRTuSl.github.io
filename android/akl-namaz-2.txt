@@ -1,0 +1,23 @@
+Sürükleme tutamacı
+Ayarlar
+Bilgisayarın klavye düzeni
+Yalnızca tuş adlarının nasıl gösterileceğini belirler.
+Türkçe Q
+ABD (US)
+Seçili cihaza otomatik bağlan
+Telefonun ses tuşları bağlı cihazın sesini değiştirsin
+Bağlıyken ekran açık kalsın
+Touchpad
+İmleç hızı
+1,6×
+Kaydırma hızı
+1,0×
+Doğal kaydırma (içerik parmakla birlikte)
+"Tümünü başlat" geri sayımı
+3 sn
+Bağlantı tanısı
+Sürüm 1.4.0 · Bluetooth açık · hizmet kayıtlı · durum READY · hedef - · Android 14 Google sdk_gphone64_x86_64 · yol Bluetooth
+14:21:47 Klavye hizmeti kaydı istendi: tamam
+14:21:47 Klavye hizmeti kayıtlı
+14:23:03 Bluetooth adı geçici olarak "MaCRoBLue Klavye-Mouse" yapıldı
+14:25:14 Bluetooth adı geri alındı: sdk_gphone64_x86_64

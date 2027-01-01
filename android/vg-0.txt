@@ -1,0 +1,10 @@
+VidiGuard'a hoş geldiniz
+Kısa kullanma kılavuzu. Daha sonra Ayarlar'dan yeniden açabilirsiniz.
+Atla
+Başlangıç
+İki telefonu hazırlama
+VidiGuard'ı her iki telefona da kurun. Eski telefonda "Kamera olsun", kendi telefonunuzda "İzleme ve yönetim" seçeneğine dokunun.
+Uygulamayı öteki telefona kurmak için "Başka telefona kur" karekodunu o telefonun kamerasına okutabilirsiniz.
+Telefonları eşleştirme
+Kamera telefonunda "Telefon ekle" bölümünü açın. İzleyen telefonda "Karekodu okut" deyin ya da ekrandaki 8 rakamı yazın.
+Uzaktaki bir telefon için "Davet gönder" ile kodu mesajla iletin. Karşı taraf mesajın tamamını yapıştırabilir. Daveti kabul eden telefon, siz onaylamadan izleyemez.

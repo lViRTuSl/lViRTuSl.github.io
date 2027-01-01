@@ -1,0 +1,19 @@
+Geri
+Ayarlar
+Bu telefon için
+Görünüm
+Seçili
+Petrol
+Gece mavisi
+Gün batımı
+Telefona uy
+Açık
+Koyu
+Veri kullanımı
+Veri tasarrufu
+Kapalı
+Açıkken canlı görüntü, hat iyi olsa da küçük boyda ve az veriyle gelir. Kameradaki kayıtların kalitesi değişmez. Kapalıyken görüntü hattın durumuna göre kendisi ayarlanır.
+Uygulama kilidi
+Uygulama parmak izinizle ya da telefonunuzun ekran kilidiyle açılır. Ayrı bir PIN yoktur. Kilitliyken çekim ve kayıt sürer.
+Kullanma kılavuzu
+Bütün özelliklerin kısa anlatımı

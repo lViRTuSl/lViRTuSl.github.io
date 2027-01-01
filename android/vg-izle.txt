@@ -1,0 +1,12 @@
+Geri
+Kamera ekle
+Kamera olacak telefonda VidiGuard'ı aç, kamera modunu başlat. Ekranında bir karekod ve 8 rakam çıkar.
+Karekodu okut
+Ya da kodla ekle
+Kameranın adresi
+8 rakamlı kod
+Eşleştir
+Davet yapıştır
+Kamera olacak telefona mesaj gönder
+Mesajda indirme bağlantısı ve kod olur. Kod girilene kadar VidiGuard bu telefonda açık kalsın.
+Davet gönder

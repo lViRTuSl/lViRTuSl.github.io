@@ -1,0 +1,13 @@
+Sayfayı kapat
+Sürükleme tutamacı
+Ayarlar
+Bilgisayarın klavye düzeni
+Yalnızca tuş adlarının nasıl gösterileceğini belirler.
+Türkçe Q
+ABD (US)
+Seçili cihaza otomatik bağlan
+Telefonun ses tuşları bağlı cihazın sesini değiştirsin
+Bağlıyken ekran açık kalsın
+Touchpad
+İmleç hızı
+1,6×

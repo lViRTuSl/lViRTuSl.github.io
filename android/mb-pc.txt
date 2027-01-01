@@ -1,0 +1,11 @@
+Sayfayı kapat
+Sürükleme tutamacı
+Bilgisayar
+Geri
+1. Telefonda çıkan "görünür olsun" isteğine izin ver.
+2. Bilgisayarda: Ayarlar > Bluetooth ve cihazlar > Cihaz ekle > Bluetooth.
+3. Listeden "MaCRoBLue Klavye-Mouse"u seç, iki ekranda da onayla.
+Bu cihazda telefon eskiden kalma bir eşleşmeyle duruyorsa önce oradan kaldır.
+Hazır, cihaz bekleniyor…
+Yeniden görünür yap
+Telefondan seç

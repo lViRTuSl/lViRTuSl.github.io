@@ -1,0 +1,18 @@
+Veri kullanımı
+Veri tasarrufu
+Kapalı
+Açıkken canlı görüntü, hat iyi olsa da küçük boyda ve az veriyle gelir. Kameradaki kayıtların kalitesi değişmez. Kapalıyken görüntü hattın durumuna göre kendisi ayarlanır.
+Uygulama kilidi
+Uygulama parmak izinizle ya da telefonunuzun ekran kilidiyle açılır. Ayrı bir PIN yoktur. Kilitliyken çekim ve kayıt sürer.
+Kullanma kılavuzu
+Bütün özelliklerin kısa anlatımı
+Gizlilik ve güvenlik
+Görüntüleri kim görebilir, sunucu ne tutar
+Sürüm notları
+Kurulu sürüm: 0.7.2
+Güncelleme
+Kurulu sürüm
+0.7.2
+En yeni sürüm kurulu.
+Kendini güncelleyebilmesi için bir kez izin ver.
+Güncelleme izni ver

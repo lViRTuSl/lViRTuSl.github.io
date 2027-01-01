@@ -1,0 +1,20 @@
+Örnek: 1-2-3
+Sınırsız döngü · 120±25 ms
+Başlat
+Diğer
+1
+2
+3
+Tuş
+Zamanlama ve döngü
+Makro satırı ekle
+MaCRoBLue
+Bağlı değil · üstten cihaz seçin
+Ayarlar
+Cihaz ekle
+Eşleştir / bağlan
+Kumanda
+Touchpad
+Klavye
+Makro
+Makro
