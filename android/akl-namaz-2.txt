@@ -1,0 +1,36 @@
+Ayarlar
+💊
+İlaç
+🕌
+Namaz
+🩺
+Sağlık
+🔔
+Bildirim
+!
+👤
+Kişisel
+🔒
+Güvenlik
+📖
+Yardım
+veya şehir / ilçe
+Konum alınamadı. Konumu aç veya şehir gir.
+🌅 Sabah alarmı ne zaman çalsın?
+✓
+Ezan saatinde
+Hanefi mezhebine göre: güneş doğmadan 60 dakika önce.
+İmsakta
+Sabah namazının vakti girer girmez.
+Güneş doğmadan kaç dakika önce?
+Güneş doğmadan kaç dakika önce?: Azalt
+−
+60 dk
+Güneş doğmadan kaç dakika önce?: Artır
++
+Ezan saati ile göre değişebilir; camindeki ezana göre ayarla. Ramazan'da alarm kendiliğinden imsakta çalar.
+Bugün
+İlaçlar
+Namaz
+Analiz
+Ayarlar

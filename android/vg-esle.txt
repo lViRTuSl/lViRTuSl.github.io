@@ -1,0 +1,10 @@
+İzleyecek telefonda "Kamera ekle"ye bas
+Eşleştirme karekodu
+Karekod okutamıyorsa bu 8 rakamı yaz:
+7571 5852
+Kameranın adresi: 10.0.2.16
+Kapat
+Mesajla davet et
+Davet yapıştır
+IP kamera ekle
+Evdeki IP kamerayı bu telefona bağla

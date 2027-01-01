@@ -1,0 +1,30 @@
+Ayarlar
+💊
+İlaç
+🕌
+Namaz
+🩺
+Sağlık
+🔔
+Bildirim
+!
+👤
+Kişisel
+🔒
+Güvenlik
+📖
+Yardım
+⚠️ Hatırlatmalar çalmayabilir. Düzeltmek için buraya dokun.
+🕌 Namaz vakitlerini hatırlat
+Vakitler için konum gerekli.
+📍 Konum
+Konum yok
+Konum 6 saatte bir otomatik güncellenir.
+📍 Güncelleniyor…
+veya şehir / ilçe
+🌅 Sabah alarmı ne zaman çalsın?
+Bugün
+İlaçlar
+Namaz
+Analiz
+Ayarlar

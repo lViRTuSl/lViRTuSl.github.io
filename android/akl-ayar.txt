@@ -1,0 +1,38 @@
+Ayarlar
+💊
+İlaç
+🕌
+Namaz
+🩺
+Sağlık
+🔔
+Bildirim
+!
+👤
+Kişisel
+🔒
+Güvenlik
+📖
+Yardım
+⚠️ Hatırlatmalar çalmayabilir. Düzeltmek için buraya dokun.
+💊 İlaç saati gelince
+✓
+İlaç saatinde ses çalsın
+1 saat önce ses çalsın
+İlaç saatinde sessiz bildirim gelir.
+Ses çalmasın
+İlaç için hiç sesli bildirim gelmez.
+Tam ekran hatırlat
+Ekran kilitliyken de ilacın fotoğrafıyla açılır
+"Ertele" deyince kaç dakika sonra?
+"Ertele" deyince kaç dakika sonra?: Azalt
+−
+10 dk
+"Ertele" deyince kaç dakika sonra?: Artır
++
+Bildirim alanında göster
+Bugün
+İlaçlar
+Namaz
+Analiz
+Ayarlar

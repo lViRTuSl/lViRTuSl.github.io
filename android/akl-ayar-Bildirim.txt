@@ -1,0 +1,38 @@
+Ayarlar
+💊
+İlaç
+🕌
+Namaz
+🩺
+Sağlık
+🔔
+Bildirim
+!
+👤
+Kişisel
+🔒
+Güvenlik
+📖
+Yardım
+⚠️ Alarm ve bildirim izinleri
+Hatırlatmaların çalması için ❌ olanlarda "Düzelt"e dokun.
+✅
+Bildirim izni
+✅
+Bildirimler açık
+✅
+Tam zamanında alarm izni
+❌
+Pil kısıtlaması yok
+Düzelt
+✅
+Kilit ekranında tam ekran alarm
+✅
+Alarm sesi açık
+Bildirim alanında sürekli kal
+Uygulamanın arka planda kapatılmasını önler
+Bugün
+İlaçlar
+Namaz
+Analiz
+Ayarlar

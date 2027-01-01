@@ -1,0 +1,6 @@
+Çekiyor
+Çekim 0 dk sürüyor, saniyede 5 kare
+sdk_gphone64_x86_64  01.01.2027 14:37:09
+Pil %100, prizde  25,0 °C
+İzleyecek telefonda "Kamera ekle"ye bas
+Eşleştirme karekodu

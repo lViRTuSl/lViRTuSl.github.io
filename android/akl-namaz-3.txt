@@ -1,0 +1,36 @@
+Ayarlar
+💊
+İlaç
+🕌
+Namaz
+🩺
+Sağlık
+🔔
+Bildirim
+!
+👤
+Kişisel
+🔒
+Güvenlik
+📖
+Yardım
+Güneş doğmadan kaç dakika önce?
+Güneş doğmadan kaç dakika önce?: Azalt
+−
+60 dk
+Güneş doğmadan kaç dakika önce?: Artır
++
+Ezan saati ile göre değişebilir; camindeki ezana göre ayarla. Ramazan'da alarm kendiliğinden imsakta çalar.
+🔔 Hangi vakitlerde hatırlatayım?
+Sabah
+imsak
+Güneş
+sessiz bildirim
+Öğle
+İkindi
+Akşam
+Bugün
+İlaçlar
+Namaz
+Analiz
+Ayarlar

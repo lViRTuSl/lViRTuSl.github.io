@@ -1,0 +1,24 @@
+Ayarlar
+💊
+İlaç
+🕌
+Namaz
+🩺
+Sağlık
+🔔
+Bildirim
+!
+👤
+Kişisel
+🔒
+Güvenlik
+📖
+Yardım
+⚠️ Hatırlatmalar çalmayabilir. Düzeltmek için buraya dokun.
+🕌 Namaz vakitlerini hatırlat
+Açınca konumuna göre Diyanet vakitleriyle namaz hatırlatması ve alarm kurulur.
+Bugün
+İlaçlar
+Namaz
+Analiz
+Ayarlar
