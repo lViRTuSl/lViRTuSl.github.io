@@ -35,79 +35,43 @@ for c in ['enter','clock -e hhmm 2030','battery -e level 100 -e plugged false','
 def guvenli(f):
     try:f()
     except Exception as e:print('HATA',f.__name__,e,flush=True)
+def sus(p):print(sh(f'logcat -d -s AndroidRuntime:E')[-1500:],flush=True)
+def kay(y1=1800,y2=700):sh(f'input swipe 540 {y1} 540 {y2} 500');time.sleep(1.5)
 def macro():
-    ac('MaCRoBLue','com.virtus.macroblue');sh('input keyevent 4');time.sleep(2)
-    for i,x in enumerate([150,520,722,924],1):sh(f'input tap {x} 2190');time.sleep(3);shot(f'macroblue-{i}')
-def yeni():
-    ac('YeniKapi','com.virtus.yenikapi');shot('yenikapi-0')
-    for t in ['Tamam','Anladım','Başla','Kapat']:
-        if any(t==x for x,_ in ui()):tap(t)
-    shot('yenikapi-1');sh('input tap 540 650');time.sleep(3)
-    for t in ['Tamam','OK']:
-        if any(t==x for x,_ in ui()):tap(t)
-    time.sleep(6);shot('yenikapi-2')
-    for i,t in enumerate(['Duvar','Kullanım','Ayarlar'],3):tap(t,last=True,wait=3);shot(f'yenikapi-{i}')
-def soz():
-    ac('SozMuzikKlipAI','com.virtus.sozklip');shot('sozmuzik-0');swipe();shot('sozmuzik-1');swipe();shot('sozmuzik-2');sh('input swipe 540 700 540 1900 200');sh('input swipe 540 700 540 1900 200');tap('Ayarlar',wait=3);shot('sozmuzik-3')
-def vid():
-    ac('viddown','com.viddown.app');time.sleep(12);tap('Tamam',wait=3);shot('viddown-0')
-    if tap('YouTube, X'):
-        sh('input text https://archive.org/details/BigBuckBunny_124');time.sleep(1);sh('input keyevent 4');time.sleep(1)
-        tap('Ekle','Listeye Ekle','İndir',wait=15);shot('viddown-3');tap('Tümünü','İndirmeye Başla','Başlat',wait=9);shot('viddown-4')
+    p='com.virtus.macroblue';ac('MaCRoBLue',p);shot('mb-0');sh('input keyevent 4');time.sleep(2)
+    for i,x in enumerate([150,520,722,924],1):sh(f'input tap {x} 2190');time.sleep(3);shot(f'mb-{i}')
+    sh('input tap 150 2190');time.sleep(2)
+    tap('Cihaz ekle','Ekle',wait=3);izin();shot('mb-ekle');tap('Android TV',wait=4);shot('mb-tv');tap('Geri',wait=2);tap('Bilgisayar',wait=3);izin();shot('mb-pc');sus(p)
 def akl():
-    ac('AKLIMDA','com.virtus.remens');shot('aklimda-0');tap('Kadın');
+    p='com.virtus.remens'
+    for o in ['SCHEDULE_EXACT_ALARM','USE_FULL_SCREEN_INTENT','SYSTEM_ALERT_WINDOW']:sh(f'appops set {p} {o} allow')
+    sh(f'dumpsys deviceidle whitelist +{p}');ac('AKLIMDA',p);shot('akl-0');tap('Erkek')
     for i in range(12):
         x=[t for t,_ in ui()]
-        if 'Bugün' in x and 'Takvim' in x:break
-        if 'Başlangıç' in ' '.join(x) and i>1 and any('Son reglin' in t for t in x):
-            shot('aklimda-son');tap('Başlangıç',wait=2);tap('Tamam','OK','Seç')
+        if 'Bugün' in x and 'Ayarlar' in x:break
         if not (tap('İleri') if 'İleri' in x else tap('Başla') if 'Başla' in x else tap('Tamam','Kapat','Anladım')):break
         izin()
-    time.sleep(3);izin();shot('aklimda-1')
-    for i,t in enumerate(['Takvim','İlaçlar','Namaz','Analiz','Ben','Bugün'],2):tap(t,last=True,wait=3);shot(f'aklimda-{i}')
-def yaz(m):sh(f'input text {m}');time.sleep(1.5)
+    time.sleep(3);izin();shot('akl-bugun');tap('Ayarlar',last=True,wait=3);shot('akl-ayar')
+    for t in ['Namaz','Sağlık','Bildirim']:
+        tap(t,wait=3);shot('akl-ayar-'+t)
+        if t=='Namaz':
+            anahtar();izin();time.sleep(4);shot('akl-namaz-1');kay();shot('akl-namaz-2');kay();shot('akl-namaz-3');kay(700,1900);kay(700,1900);kay(700,1900)
+    sus(p)
 def anahtar(n=0):
     a('shell','uiautomator dump /sdcard/u.xml')
     try:b=[[int(v) for v in re.findall(r'\d+',x.get('bounds'))] for x in X.fromstring(a('exec-out','cat /sdcard/u.xml')).iter('node') if x.get('checkable')=='true'][n];sh(f'input tap {(b[0]+b[2])//2} {(b[1]+b[3])//2}');time.sleep(3)
     except Exception as e:print('anahtar',e)
-def ilac(ad,kez):
-    tap('İlaçlar',last=True,wait=3)
-    if not tap('İlaç ekle',wait=3):return
-    tap('Kapat','Şimdi değil') if any('izin' in t.lower() for t,_ in ui()) else None
-    if not tap('ör. Parol'):
-        swipe();tap('ör. Parol')
-    yaz(ad);sh('input keyevent 111');time.sleep(1);shot('akl-ara-'+ad)
-    tap('adıyla ekle',wait=3);shot('akl-ekle-'+ad)
-    tap(str(kez));swipe();shot('akl-ekle2-'+ad)
-    tap('Kaydet','Ekle','Evet, ekle',last=True,wait=3);shot('akl-ekle3-'+ad)
-def akl2():
-    p='com.virtus.remens'
-    a('install','-r','-g','apk/AKLIMDA.apk',t=180)
-    for o in ['SCHEDULE_EXACT_ALARM','USE_FULL_SCREEN_INTENT','SYSTEM_ALERT_WINDOW']:sh(f'appops set {p} {o} allow')
-    sh(f'dumpsys deviceidle whitelist +{p}');a('emu','geo','fix','28.9784','41.0082')
-    sh('settings put secure location_mode 3')
-    sh(f'monkey -p {p} -c android.intent.category.LAUNCHER 1');time.sleep(9);izin();tap('Kadın')
-    for i in range(12):
-        x=[t for t,_ in ui()]
-        if 'Bugün' in x and 'Takvim' in x:break
-        if not (tap('İleri') if 'İleri' in x else tap('Başla') if 'Başla' in x else tap('Tamam','Kapat','Anladım')):break
-        izin()
-    time.sleep(3);izin()
-    tap('Namaz',last=True,wait=3);anahtar();izin();time.sleep(6);tap('📍',wait=2);shot('akl-konum');swipe()
-    if tap('şehir / ilçe'):
-        yaz('Istanbul');time.sleep(1);shot('akl-konum2');b=[b for t,b in ui() if t=='Ayarla'][-1];sh(f'input tap {(b[0]+b[2])//2} {(b[1]+b[3])//2}');time.sleep(12)
-    shot('akl-namaz0');tap('Bugün',last=True);tap('Namaz',last=True,wait=4);shot('akl-namaz');swipe();shot('akl-namaz2')
-    sh(f'pm clear {p}');sh(f'pm grant {p} android.permission.POST_NOTIFICATIONS')
-    sh(f'monkey -p {p} -c android.intent.category.LAUNCHER 1');time.sleep(9);izin();tap('Erkek')
-    for i in range(12):
-        x=[t for t,_ in ui()]
-        if 'Bugün' in x and 'Takvim' in x:break
-        if not (tap('İleri') if 'İleri' in x else tap('Başla') if 'Başla' in x else tap('Tamam','Kapat','Anladım')):break
-        izin()
-    time.sleep(5);sh(f'monkey -p {p} -c android.intent.category.LAUNCHER 1');time.sleep(8);izin()
-    for i in range(8):
-        x=[t for t,_ in ui()]
-        if 'Bugün' in x and 'İlaçlar' in x:break
-        tap('İleri') if 'İleri' in x else tap('Başla') if 'Başla' in x else tap('Erkek','Tamam','Kapat','Anladım');izin()
-    time.sleep(3);izin();shot('akl-erkek');swipe();shot('akl-erkek2');swipe();shot('akl-erkek3')
-for f in (akl2,):guvenli(f)
+def vidi():
+    p='com.virtus.vidiguard.deneme';print(a('install','-r','-g','apk/VidiGuard.apk',t=240)[-200:],sh('getprop ro.product.cpu.abilist'),flush=True)
+    sh(f'dumpsys deviceidle whitelist +{p}');sh(f'monkey -p {p} -c android.intent.category.LAUNCHER 1');time.sleep(12);shot('vg-0');sus(p)
+    for t in ['Başla','Atla','Kapat','Tamam','Anladım','Devam']:
+        if any(t==x for x,_ in ui()):tap(t,wait=3);break
+    shot('vg-1');tap('Ayarlar',wait=3);shot('vg-ayar');kay();shot('vg-ayar2');sh('input keyevent 4');time.sleep(2)
+    tap('Kamera olsun',wait=4);izin();shot('vg-once');kay();tap('Çekime başla',wait=14);izin();time.sleep(4);shot('vg-cek');kay();shot('vg-cek2');tap('Telefon ekle',wait=4);shot('vg-esle');sus(p)
+    sh(f'am force-stop {p}');sh(f'pm clear {p}')
+    for g in ['CAMERA','RECORD_AUDIO','POST_NOTIFICATIONS']:sh(f'pm grant {p} android.permission.{g}')
+    sh(f'monkey -p {p} -c android.intent.category.LAUNCHER 1');time.sleep(9)
+    for t in ['Başla','Atla','Kapat','Tamam','Anladım','Devam']:
+        if any(t==x for x,_ in ui()):tap(t,wait=3);break
+    tap('İzleme ve yönetim',wait=4);shot('vg-izle');sus(p)
+for f in (macro,akl,vidi):guvenli(f)

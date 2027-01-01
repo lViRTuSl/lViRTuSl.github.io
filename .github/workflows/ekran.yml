@@ -2,16 +2,56 @@ name: ekran
 on: { push: { branches: [ekran] } }
 permissions: { contents: write }
 jobs:
-  windows:
-    runs-on: windows-latest
-    timeout-minutes: 10
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - shell: pwsh
-        run: ./gs/cek.ps1
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+          mkdir -p apk
+          curl -sL https://github.com/lViRTuSl/AKLIMDA/raw/main/release/AKLIMDA.apk -o apk/AKLIMDA.apk
+          curl -sL https://github.com/lViRTuSl/vidiguard-surumler/raw/main/VidiGuard.apk -o apk/VidiGuard.apk
+          curl -sL https://github.com/lViRTuSl/MaCRoBLue/releases/download/v1.4.0/MaCRoBLue-1.4.0.apk -o apk/MaCRoBLue.apk; ls -l apk
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disk-size: 6000M
+          cores: 4
+          ram-size: 4096M
+          emulator-boot-timeout: 400
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back virtualscene
+          script: timeout 900 python3 cek.py
       - if: always()
-        shell: bash
-        run: |
-          cd o && git init -q -b ekran-cikti-gs && git add -A
+        uses: actions/upload-artifact@v4
+        with: { name: android, path: o }
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { repository: lViRTuSl/TVOyunlari, ref: main }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - run: |
+          P=app/src/main/java/com/virtus/tombala; B="$P/poly/Json.kt $P/poly/Board.kt $P/poly/Market.kt $P/poly/Rules.kt $P/poly/Engine.kt $P/poly/Brain.kt $P/poly/Http.kt $P/poly/Room.kt $P/poly/Node.kt $P/poly/Party.kt $P/poly/Relay.kt $P/poly/Door.kt"
+          kotlinc $B $P/kart/{Kart,Batak,Pis,Table}.kt tools/kart/Masa.kt -include-runtime -d /tmp/ka.jar 2>&1 | grep -v warning | head -20 || true
+          mkdir -p /tmp/pw o && cd /tmp/pw && npm init -y >/dev/null && npm i --silent playwright@1.63.0 >/dev/null 2>&1
+      - run: ln -s /tmp/pw/node_modules node_modules; timeout -k 5 340 node tools/kart/ekran.mjs o java -cp /tmp/ka.jar | grep -v ^TAMAM || true
+      - uses: actions/upload-artifact@v4
+        with: { name: web, path: o }
+  topla:
+    needs: [android, web]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: o }
+      - run: |
+          cd o && git init -q -b ekran-cikti-d && git add -A
           git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm cikti
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ekran-cikti-gs
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ekran-cikti-d
